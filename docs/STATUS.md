@@ -1,6 +1,6 @@
 # Portfolio — Status
 
-_Last updated: 2026-11-04_
+_Last updated: 2026-12-18_
 
 ## Current state
 malekbadawi.com is live and deploys from `main` through Vercel. The site is React 19 + Vite 8 with plain CSS.
@@ -21,13 +21,15 @@ On 2026-11-04 the site was redesigned as one scrolling page. It's based on the `
 | Projects | Community Coffee, PFT Navigator, MRI Motion Agent, Golf Swing |
 | Contact | Email, LinkedIn, GitHub, Resume (`public/MalekBadawiResumePortfolio.pdf`) |
 
+Community Coffee shows its admin dashboard, captured from the app running locally on its sample data. MRI Motion Agent shows one MR-ART participant's middle sagittal slice twice: the standard scan (expert score 1) above a head-motion scan (score 3), cropped from the project's own montages. PFT Navigator shows the Navigator's room search over the first-floor atrium in Unreal Engine.
+
 Images are compressed to 1200px on the long edge, and the golf GIF to 420px wide. A full scroll loads about 3.6 MB of images, down from about 13.7 MB.
 
 ## In progress
 - None
 
 ## Up next
-1. Add images for the entries that don't have their own yet: LSU Senate, Community Coffee, PFT Navigator, MRI Motion Agent. Each needs only an `images` entry in the content.
+1. Add an image for LSU Senate, the one entry without its own. It needs only an `images` entry in the content.
 2. Golf GIF:
    - It still loops while you read.
    - At 1.8 MB it's the largest file on the page; a short muted video would be much smaller.
