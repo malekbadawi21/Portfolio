@@ -20,6 +20,8 @@ import uclImg3 from '../assets/UCLPics/UCLSLIDE1.png'
 import uclImg4 from '../assets/UCLPics/UCLSLIDE2.png'
 import lsuImg from '../assets/LSUPics/IMG_3219.jpg'
 import golfGif from '../assets/ProjectPics/golf_swing.gif'
+import communityCoffeeImg from '../assets/ProjectPics/community_coffee_dashboard.png'
+import mriMotionImg from '../assets/ProjectPics/mri_motion_compare.png'
 
 import photo0 from '../assets/PersonalityPics/DC315D96-E015-4833-A50C-4C34E06EA505.JPG'
 import photo1 from '../assets/PersonalityPics/IMG_1099.JPG'
@@ -97,7 +99,9 @@ const columns = [
         id: 'community-coffee',
         label: 'Community Coffee',
         title: 'Community Coffee Onboarding Platform',
-        body: 'Through LSU\'s Applied Intelligence Lab, our team built an in-house onboarding web app for Community Coffee, grounded in the company\'s own onboarding data. It streamlines onboarding: new hires see their role\'s tasks the moment they\'re added. We also built an AI onboarding buddy that answers a hire\'s questions from their own plan, and an admin analytics dashboard tracking every hire\'s progress. Built with React, FastAPI, and PostgreSQL.',      },
+        body: 'Through LSU\'s Applied Intelligence Lab, our team built an in-house onboarding web app for Community Coffee, grounded in the company\'s own onboarding data. It streamlines onboarding: new hires see their role\'s tasks the moment they\'re added. We also built an AI onboarding buddy that answers a hire\'s questions from their own plan, and an admin analytics dashboard tracking every hire\'s progress. Built with React, FastAPI, and PostgreSQL.',
+        images: [{ src: communityCoffeeImg, w: 1200, h: 817 }],
+      },
       {
         id: 'pft-navigator',
         label: 'PFT Navigator',
@@ -109,6 +113,7 @@ const columns = [
         label: 'MRI Motion Agent',
         title: 'MRI Motion Agent',
         body: 'Can a vision model tell when an MRI scan is ruined by head motion? That\'s the question behind my CSC 4700 project. Using MR-ART, an open dataset of 436 expert-rated brain scans, I render slice montages, including a boosted view that exposes faint artifacts, and ask vision models to rate each scan\'s clinical usability. Early results: the models rank scans correctly but rarely call one unusable, while a regression on MRIQC metrics catches the worst scans but blurs good from medium. That\'s why I\'m building an agent that combines both.',
+        images: [{ src: mriMotionImg, w: 306, h: 626 }],
       },
       {
         id: 'golf',
