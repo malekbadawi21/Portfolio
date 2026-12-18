@@ -75,7 +75,7 @@ const columns = [
         id: 'lsu',
         label: 'LSU',
         title: 'Louisiana State University',
-        body: 'Studying Software Engineering at Louisiana State University with minors in Mathematics and Honors Research, as a Stamps Scholar. I\'m building toward a focus in AI and machine learning.\n\nI\'m currently taking LLM Application Development! A project-based course where cross-functional teams build LLM-enabled applications for real Louisiana businesses. The curriculum covers probabilistic language models, tokenization, agentic system design, human-AI interaction, and local model fine-tuning. It\'s exactly the kind of applied, state-of-the-art work I want to be doing.',
+        body: 'Studying Software Engineering at Louisiana State University with minors in Mathematics and Honors Research, as a Stamps Scholar. I\'m building toward a focus in AI and machine learning.\n\nThis fall, I took LLM Application Development, a project-based course where cross-functional teams build LLM-enabled applications for real Louisiana businesses. The curriculum covers probabilistic language models, tokenization, agentic system design, human-AI interaction, and local model fine-tuning. It\'s exactly the kind of applied, state-of-the-art work I want to be doing.',
         images: [{ src: lsuImg, w: 1200, h: 783 }],
       },
       {
@@ -107,14 +107,14 @@ const columns = [
         id: 'pft-navigator',
         label: 'PFT Navigator',
         title: 'PFT Navigator',
-        body: 'PFT Navigator makes LSU\'s 3D digital twin of Patrick F. Taylor Hall useful for students: explore the building, search for a room, course, professor, or department, get a route, then walk it in first person. For my team, I manage the shared GitHub and build navigation features in Unreal Engine with Blueprints and UMG, including destination selection, room highlighting, floor-path visualization, and guided routing, all driven by structured JSON data connected to the digital twin.',
+        body: 'PFT Navigator makes LSU\'s 3D digital twin of Patrick F. Taylor Hall useful for students: explore the building, search for a room, course, professor, or department, get a route, then walk it in first person. For my team, I managed the shared GitHub and built navigation features in Unreal Engine with Blueprints and UMG, including destination selection, room highlighting, floor-path visualization, and guided routing, all driven by structured JSON data connected to the digital twin.',
         images: [{ src: pftNavigatorImg, w: 1200, h: 1079 }],
       },
       {
         id: 'mri-motion',
         label: 'MRI Motion Agent',
         title: 'MRI Motion Agent',
-        body: 'Can a vision model tell when an MRI scan is ruined by head motion? That\'s the question behind my CSC 4700 project. Using MR-ART, an open dataset of 436 expert-rated brain scans, I render slice montages, including a boosted view that exposes faint artifacts, and ask vision models to rate each scan\'s clinical usability. Early results: the models rank scans correctly but rarely call one unusable, while a regression on MRIQC metrics catches the worst scans but blurs good from medium. That\'s why I\'m building an agent that combines both.',
+        body: 'Can a vision model tell when an MRI scan is ruined by head motion? That\'s the question behind my CSC 4700 project. Using MR-ART, an open dataset of 436 expert-rated brain scans, I rendered slice montages, including a boosted view that exposes faint artifacts, and asked vision models to rate each scan\'s clinical usability. Early results showed the models ranked scans correctly but rarely called one unusable, while a regression on MRIQC metrics caught the worst scans but blurred good from medium. So I built an agent that combines both. On the held-out test set, it scored highest of every system I compared.',
         images: [{ src: mriMotionImg, w: 306, h: 626 }],
       },
       {
