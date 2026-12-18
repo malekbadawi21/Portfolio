@@ -22,6 +22,7 @@ import lsuImg from '../assets/LSUPics/IMG_3219.jpg'
 import golfGif from '../assets/ProjectPics/golf_swing.gif'
 import communityCoffeeImg from '../assets/ProjectPics/community_coffee_dashboard.png'
 import mriMotionImg from '../assets/ProjectPics/mri_motion_compare.png'
+import pftNavigatorImg from '../assets/ProjectPics/pft_navigator.jpg'
 
 import photo0 from '../assets/PersonalityPics/DC315D96-E015-4833-A50C-4C34E06EA505.JPG'
 import photo1 from '../assets/PersonalityPics/IMG_1099.JPG'
@@ -107,6 +108,7 @@ const columns = [
         label: 'PFT Navigator',
         title: 'PFT Navigator',
         body: 'PFT Navigator makes LSU\'s 3D digital twin of Patrick F. Taylor Hall useful for students: explore the building, search for a room, course, professor, or department, get a route, then walk it in first person. For my team, I manage the shared GitHub and build navigation features in Unreal Engine with Blueprints and UMG, including destination selection, room highlighting, floor-path visualization, and guided routing, all driven by structured JSON data connected to the digital twin.',
+        images: [{ src: pftNavigatorImg, w: 1200, h: 1079 }],
       },
       {
         id: 'mri-motion',
